@@ -2,10 +2,10 @@
 
 **## Git Flow**
 
-**## git fetch upstream**
+`git fetch upstream`
 
-**## git merge upstream/master**
+`git merge upstream/master`
 
-**## git push origin master**
+`git push origin master`
 
 **## create PR from Fork to Organization/Upstream**
